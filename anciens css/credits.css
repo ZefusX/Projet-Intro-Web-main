@@ -1,0 +1,91 @@
+/* Barre de navigation */
+nav {
+  display: flex;
+  justify-content: center;
+}
+#menu {
+  border: 1px lightblue solid;
+  border-radius: 15px;
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+  gap: 80px;
+  font-size: 24px;
+}
+.lien_nav a {
+  padding: 10px;
+  text-decoration: none;
+  color: white;
+  font-style: normal;
+  font-weight: bold;
+  border: 3px;
+  border-radius: 15px;
+}
+.lien_nav a:hover {
+  transition: 100ms;
+  animation: ease-in-out;
+  color: lightseagreen;
+}
+
+/* Positionnement du div contenant les 2 auteurs*/
+#auteurs {
+  justify-content: center;
+  display: flex;
+  /* Crée un espacement au milieu(justify-content: center;) de 8% entre les div*/
+  gap: 8%;
+  width: 100%;
+  height: 100px;
+  margin-top: 30px;
+}
+
+/* Style commun aux 2 auteurs */
+#auteurs div {
+  /* On set les caractéristiques de la bordure 1 par 1 pour 
+  pouvoir modifier la couleur indépendament pour chaque auteur*/
+  border-width: 3px;
+  border-style: solid;
+
+  width: 35%;
+  height: 50px;
+  padding-top: 20px;
+  text-align: center;
+  color: white;
+}
+/* Style propre à l'auteur théo*/
+#theo {
+  /* Fonction linear gradient(), prend ici en parametre une direction, une couleur de départ et de fin.
+    réalise un dégradé automatiquement de la 1ere couleur vers la 2e en fonction de la direction.  le "1"
+    initialise la propriété border-image-slice à 1, 
+    */
+  border-image: linear-gradient(to right, #2a7b9b, #57c785) 1;
+  margin-left: 10%;
+}
+/* Style propre à l'auteur arthur*/
+#arthur {
+  border-image: linear-gradient(to right, #57c785, #b4d071) 1;
+  margin-right: 10%;
+}
+
+/* Styles commun a tout le tableau des sources*/
+#tableau_musique {
+  width: 80%;
+  margin: 3%;
+  margin-left: 5%;
+}
+
+/* Gère les "traits verticaux" du tableau */
+.chanson td {
+  padding-left: 20px;
+  border-left: 2px solid white;
+  margin-left: 100px;
+}
+
+/* Gère l'apaparence des titres du tableau (types chansons, auteurs & sources) */
+.categorie {
+  padding-top: 35px;
+  padding-bottom: 10px;
+  position: relative;
+  right: 10px;
+  font-size: xx-large;
+}

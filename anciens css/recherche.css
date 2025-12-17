@@ -1,0 +1,74 @@
+/* Feuille de style qui gère la Page de Recherche */
+nav {
+  display: flex;
+  justify-content: center;
+}
+
+#menu {
+  border: 1px lightblue solid;
+  border-radius: 15px;
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+  gap: 80px;
+  font-size: 24px;
+}
+
+.lien_nav a {
+  padding: 10px;
+  text-decoration: none;
+  color: white;
+  font-style: normal;
+  font-weight: bold;
+  border: 3px;
+  border-radius: 15px;
+}
+
+.lien_nav a:hover {
+  transition: 100ms;
+  animation: ease-in-out;
+  color: lightseagreen;
+}
+
+#styles_musique {
+  justify-content: center;
+  display: flex;
+  padding-top: 20px;
+  gap: 30px;
+  height: 450px;
+  width: 100%;
+}
+
+#styles_musique a:hover {
+  transition: 100ms;
+  animation: ease-in-out;
+  background-color: #3f3a51;
+}
+#carte1 {
+  border-width: 4px;
+  border-style: solid;
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
+  background: #302b42;
+  width: 30%;
+}
+
+#carte2 {
+  border-width: 4px;
+  border-style: solid;
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
+  background: #302b42;
+  width: 30%;
+}
+
+#carte3 {
+  border-width: 4px;
+  border-style: solid;
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
+  background: #302b42;
+  width: 30%;
+}
+
+body {
+  background-color: #302b42;
+}

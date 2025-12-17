@@ -1,0 +1,349 @@
+/* ----- Page accueil ----- */
+
+body {
+  background-color: #302b42; /* Couleur de l'arrière plan en format hex (gris foncé) */
+  width: 100%;
+  height: 100%;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, sans-serif;
+}
+
+h1 {
+  color: white;
+  font-weight: 900; /* Police du h1 en poids 900 pour être très gras */
+  font-size: 72px;
+}
+
+h2 {
+  color: white;
+  font-weight: 900;
+  font-size: 48px;
+}
+
+nav {
+  /* Balise nav pour créer le menu des liens en haut de page*/
+  display: flex; /* Display flex pour faciliter la disposition des élémnents*/
+  justify-content: center; /* Permet de centrer */
+}
+
+/* ID de la barre de navigation en haut de page*/
+#menu {
+  border: 1px lightblue solid;
+  border-radius: 15px;
+  display: flex;
+  list-style-type: none; /* Pour retirer les puces de la liste de lien*/
+  margin: 0;
+  padding: 10px;
+  gap: 80px; /* Gap entre les liens, marche avec le display flex*/
+  font-size: 24px;
+}
+
+.lien_nav a {
+  padding: 10px;
+  text-decoration: none; /* Pour supprimer le soulignement des balises a par défauts */
+  color: white;
+  font-style: normal;
+  font-weight: bold;
+  border: 3px;
+  border-radius: 15px; /* Pour arrondir avec un rayon de 15px les bordures*/
+}
+
+.lien_nav a:hover {
+  transition: 100ms; /*Animation quand on passe la souris sur les liens (dure 100ms)*/
+  animation: ease-in-out; /*Permet d'afficher l'animation de fondu lorqu'on passe la sourissur le lien et lorsque qu'on quitte le lien avec la souris*/
+  color: lightseagreen;
+}
+
+.contenu1 {
+  text-align: center;
+  display: flex;
+  flex-direction: column; /* Pour facilier la disposition des éléments en vertical*/
+  justify-content: center;
+  padding: 150px;
+}
+
+#page_actuel {
+  color: aquamarine;
+}
+
+.contenu_bouton {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+#bouton_explore {
+  border-width: 5px;
+  border-image: linear-gradient(#2a7b9b, #57c785) 1; /*Permet d'avoir des dégradés sur les bordures : (uilisation de border-image pour gérer la bordure) et linear-gradient(val1,val2) permet de faire un dégradé allant de val1 à val2 */
+  color: white;
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  background-color: transparent; /*Arrière plan transparent*/
+  font-size: 24px;
+  font-weight: bold;
+  margin: 5px;
+}
+#bouton_a_propos {
+  border-radius: 15px;
+  background-image: linear-gradient(#2a7b9b, #57c785);
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
+  border-width: 5px;
+  font-size: 24px;
+  font-weight: bold;
+  color: black;
+  width: 100%;
+  height: 100%;
+  margin: 5px;
+}
+
+#bouton_explore:hover,
+#bouton_a_propos:hover {
+  cursor: pointer; /*Quand on passe la souris sur le bouton, le curseur devient un doigt, pour faire comprendre à l'utilisateur qu'on peut cliquer dessus */
+  animation: 100s;
+  transition: ease-in-out;
+  transition-duration: 100ms;
+  color: aquamarine;
+}
+
+hr {
+  margin-right: 30%;
+  margin-left: 30%;
+}
+
+.contenu2 {
+  padding: 150px;
+  color: lightgray;
+}
+
+p {
+  font-size: 24px;
+  color: lightgray;
+}
+
+footer {
+  border-top: 1px solid #aba5bd;
+  height: 30px;
+}
+
+footer p {
+  font-size: 24px;
+  color: lightgray;
+  padding: 150px;
+  height: 10px;
+}
+
+/* ----- Page contact ----- */
+.formulaire {
+  display: flex;
+  justify-content: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 5%;
+}
+
+label {
+  font-size: 24px;
+  color: lightgray;
+}
+
+input {
+  font-size: 24px;
+  color: lightgray;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
+}
+
+textarea {
+  font-size: 24px;
+  color: lightgray;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
+}
+
+.contenu_contact {
+  display: flex;
+  justify-content: center;
+}
+
+/* Pages genre */
+.en_tete {
+  display: flex;
+  gap: 50px;
+}
+
+#image_musique {
+  width: 20%;
+  height: 20%;
+}
+
+.liste_musique {
+  width: 100%;
+  border-collapse: collapse; /*Permet d'avoir une seule bordure qui fait le tour du tableau et pas de bordures à l'intérieur*/
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.1
+  ); /* Background en rgba pour modifier la transparence (0.1 ici) */
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+}
+
+th,
+td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  align-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+th {
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.audio {
+  width: 100%;
+  max-width: 500px;
+  filter: invert(100%) hue-rotate(180deg); /* Sert à inverser les couleurs de la balise audio pour la raccorder au thème sombre */
+  background: #111;
+  border-radius: 15px;
+  padding: 4px;
+}
+
+table {
+  color: lightgray;
+  font-size: 24px;
+}
+
+#en_tete_tab {
+  font-weight: 900;
+  color: white;
+  font-size: 28px;
+}
+
+.contenu_genre {
+  padding-right: 150px;
+  padding-left: 150px;
+  padding-top: 50px;
+}
+
+/* Page credit */
+
+/* Positionnement du div contenant les 2 auteurs*/
+#auteurs {
+  justify-content: center;
+  display: flex;
+  /* Crée un espacement au milieu(justify-content: center;) de 8% entre les div*/
+  gap: 8%;
+  width: 100%;
+  height: 100px;
+  margin-top: 30px;
+}
+
+/* Style commun aux 2 auteurs */
+#auteurs div {
+  /* On set les caractéristiques de la bordure 1 par 1 pour 
+  pouvoir modifier la couleur indépendament pour chaque auteur*/
+  border-width: 3px;
+  border-style: solid;
+
+  width: 35%;
+  height: 50px;
+  padding-top: 20px;
+  text-align: center;
+  color: white;
+}
+/* Style propre à l'auteur théo*/
+#theo {
+  /* Fonction linear gradient(), prend ici en parametre une direction, une couleur de départ et de fin.
+    réalise un dégradé automatiquement de la 1ere couleur vers la 2e en fonction de la direction.  le "1"
+    initialise la propriété border-image-slice à 1, 
+    */
+  border-image: linear-gradient(to right, #2a7b9b, #57c785) 1;
+  margin-left: 10%;
+}
+/* Style propre à l'auteur arthur*/
+#arthur {
+  border-image: linear-gradient(to right, #57c785, #b4d071) 1;
+  margin-right: 10%;
+}
+
+#tableau_musique {
+  width: 80%;
+  margin: 3%;
+  margin-left: 5%;
+}
+
+/* Gère les "traits verticaux" du tableau */
+.chanson td {
+  padding-left: 20px;
+  border-left: 2px solid white;
+  margin-left: 100px;
+}
+
+/* Liens des musiques */
+.lien_source {
+  color: lightblue;
+  text-decoration: none; /*Enleve le soulignage automatique des liens */
+}
+/* Gère l'apaparence des titres du tableau (types chansons, auteurs & sources) */
+.categorie {
+  padding-top: 35px;
+  padding-bottom: 10px;
+  position: relative;
+  right: 10px;
+  font-size: xx-large;
+}
+
+#liste_origine {
+  color: lightgray;
+  font-size: 24px;
+}
+
+/* Page recherche */
+#styles_musique {
+  justify-content: center;
+  display: flex;
+  padding-top: 20px;
+  gap: 30px;
+  height: 450px;
+  width: 100%;
+}
+
+#styles_musique a:hover {
+  transition: 100ms;
+  animation: ease-in-out;
+  background-color: #3f3a51;
+}
+
+.carte {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border-width: 4px;
+  border-style: solid;
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
+  background: #302b42;
+  width: 30%;
+}
+
+.carte img {
+  width: 50%;
+  height: 60%;
+}
+
+.paragraphe_choix {
+  margin-left: 2%;
+}
