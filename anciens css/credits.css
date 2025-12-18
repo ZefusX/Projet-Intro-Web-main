@@ -89,3 +89,8 @@ nav {
   right: 10px;
   font-size: xx-large;
 }
+
+div {
+  display: flex;
+  justify-content: center;
+}

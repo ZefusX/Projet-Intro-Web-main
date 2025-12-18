@@ -137,6 +137,10 @@ footer p {
   height: 10px;
 }
 
+#lien_histoire_musique {
+  color: white;
+}
+
 /* ----- Page contact ----- */
 .formulaire {
   display: flex;
@@ -310,6 +314,12 @@ table {
 #liste_origine {
   color: lightgray;
   font-size: 24px;
+}
+
+.source {
+  text-decoration: none;
+  color: lightblue;
+  margin-left: 15px;
 }
 
 /* Page recherche */
