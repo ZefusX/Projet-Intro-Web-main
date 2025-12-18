@@ -1,11 +1,11 @@
 /* ----- Page accueil ----- */
-
+/* Styles communs à l'ensemble du site */
 body {
   background-color: #302b42; /* Couleur de l'arrière plan en format hex (gris foncé) */
   width: 100%;
   height: 100%;
 }
-
+/* Styles communs à l'ensemble du site */
 html {
   margin: 0;
   padding: 0;
@@ -32,6 +32,7 @@ nav {
 
 /* ID de la barre de navigation en haut de page*/
 #menu {
+  /* Défini une bordure de 1px de large, de couleur bleue claire un en seul trait plein*/
   border: 1px lightblue solid;
   border-radius: 15px;
   display: flex;
@@ -47,11 +48,11 @@ nav {
   text-decoration: none; /* Pour supprimer le soulignement des balises a par défauts */
   color: white;
   font-style: normal;
-  font-weight: bold;
+  font-weight: bold; /* Pour mettre le texte en gras*/
   border: 3px;
   border-radius: 15px; /* Pour arrondir avec un rayon de 15px les bordures*/
 }
-
+/* :hover -> déclenche un style particulier lorsque l'on passe la souris dessus*/
 .lien_nav a:hover {
   transition: 100ms; /*Animation quand on passe la souris sur les liens (dure 100ms)*/
   animation: ease-in-out; /*Permet d'afficher l'animation de fondu lorqu'on passe la sourissur le lien et lorsque qu'on quitte le lien avec la souris*/
@@ -78,7 +79,12 @@ nav {
 
 #bouton_explore {
   border-width: 5px;
-  border-image: linear-gradient(#2a7b9b, #57c785) 1; /*Permet d'avoir des dégradés sur les bordures : (uilisation de border-image pour gérer la bordure) et linear-gradient(val1,val2) permet de faire un dégradé allant de val1 à val2 */
+  /*Permet d'avoir des dégradés sur les bordures : 
+  (utilisation de border-image pour gérer la bordure) 
+  et linear-gradient(val1,val2) permet de faire un dégradé 
+  allant de val1 à val2. Le 1 à la fin est la valeur de border-image-slice,
+  cela permet de spécifier que nous voulons une bordure en un seul "bloc" */
+  border-image: linear-gradient(#2a7b9b, #57c785) 1;
   color: white;
   width: 100%;
   height: 100%;
@@ -90,7 +96,8 @@ nav {
 }
 #bouton_a_propos {
   border-radius: 15px;
-  background-image: linear-gradient(#2a7b9b, #57c785);
+  background-image: linear-gradient(#2a7b9b, #57c785)
+    /* Ici pas besoin de 1 car s'applique uniquement aux dégradés sur les bordures*/;
   border-image: linear-gradient(#2a7b9b, #57c785) 1;
   border-width: 5px;
   font-size: 24px;
@@ -105,8 +112,8 @@ nav {
 #bouton_a_propos:hover {
   cursor: pointer; /*Quand on passe la souris sur le bouton, le curseur devient un doigt, pour faire comprendre à l'utilisateur qu'on peut cliquer dessus */
   animation: 100s;
-  transition: ease-in-out;
-  transition-duration: 100ms;
+  transition: ease-in-out; /*propriété ease-in-out -> transition qui commence lentement, accelere puis fini lentement */
+  transition-duration: 100ms; /* durée sur laquelle on effectue la transition ease-in-out */
   color: aquamarine;
 }
 
@@ -124,12 +131,12 @@ p {
   font-size: 24px;
   color: lightgray;
 }
-
+/* Style de pied de page*/
 footer {
   border-top: 1px solid #aba5bd;
   height: 30px;
 }
-
+/* Style de paragraphe du pied de page*/
 footer p {
   font-size: 24px;
   color: lightgray;
@@ -149,29 +156,37 @@ footer p {
 
 form {
   display: flex;
-  flex-direction: column;
+  flex-direction: column; /* Arrange les éléments en colonne automatiquement*/
   gap: 5%;
 }
-
+/* Gere le style des labels(Nom, Prenom ...) du formulaire de contact*/
 label {
   font-size: 24px;
   color: lightgray;
 }
 
 input {
+  /* Gere la dimension des inputs du formulaire*/
   font-size: 24px;
+  /* Sert uniquement pour le style du texte de l'input envoyer*/
   color: lightgray;
-  background-color: rgba(255, 255, 255, 0.1);
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.1
+  ); /* le dernier élément gere la transparence entre 0 transparent et 1 opaque*/
+  /* Genere le dégradé des bordures*/
   border-image: linear-gradient(#2a7b9b, #57c785) 1;
 }
-
+/* gere le style de la zone de texte où l'utilisateur écris une appréciation*/
 textarea {
   font-size: 24px;
   color: lightgray;
   background-color: rgba(255, 255, 255, 0.1);
   border-image: linear-gradient(#2a7b9b, #57c785) 1;
 }
-
+/* Disposition du texte "Nous contacter" dans l'onglet Contact*/
 .contenu_contact {
   display: flex;
   justify-content: center;
@@ -191,14 +206,12 @@ textarea {
 .liste_musique {
   width: 100%;
   border-collapse: collapse; /*Permet d'avoir une seule bordure qui fait le tour du tableau et pas de bordures à l'intérieur*/
-
   background: rgba(
     255,
     255,
     255,
     0.1
   ); /* Background en rgba pour modifier la transparence (0.1 ici) */
-
   border: 1px solid rgba(255, 255, 255, 0.25);
   color: white;
 }
@@ -207,9 +220,7 @@ th,
 td {
   padding: 15px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  align-content: center;
-  align-items: center;
-  text-align: center;
+  text-align: center; /* aligne le texte au centre des cases des tableaux*/
 }
 
 th {
@@ -243,7 +254,7 @@ table {
   padding-top: 50px;
 }
 
-/* Page credit */
+/* ---------- Page credit----------------  */
 
 /* Positionnement du div contenant les 2 auteurs*/
 #auteurs {
@@ -268,13 +279,12 @@ table {
   padding-top: 20px;
   text-align: center;
   color: white;
+  /* Défini la taille de la police avec des dimensions prédéfinies par CSS*/
+  font-size: x-large;
+  font-weight: 800;
 }
 /* Style propre à l'auteur théo*/
 #theo {
-  /* Fonction linear gradient(), prend ici en parametre une direction, une couleur de départ et de fin.
-    réalise un dégradé automatiquement de la 1ere couleur vers la 2e en fonction de la direction.  le "1"
-    initialise la propriété border-image-slice à 1, 
-    */
   border-image: linear-gradient(to right, #2a7b9b, #57c785) 1;
   margin-left: 10%;
 }
@@ -284,10 +294,19 @@ table {
   margin-right: 10%;
 }
 
+#tableau_musique th,
+#tableau_musique td {
+  border-bottom: none;
+  border-right: none;
+  border-top: none;
+  text-align: left;
+}
+
 #tableau_musique {
   width: 80%;
   margin: 3%;
   margin-left: 5%;
+  text-align: left;
 }
 
 /* Gère les "traits verticaux" du tableau */
@@ -308,7 +327,9 @@ table {
   padding-bottom: 10px;
   position: relative;
   right: 10px;
+  font-weight: 900;
   font-size: xx-large;
+  text-align: left;
 }
 
 #liste_origine {
@@ -350,8 +371,8 @@ table {
 }
 
 .carte img {
-  width: 50%;
-  height: 60%;
+  width: 250px;
+  height: 200%;
 }
 
 .paragraphe_choix {
